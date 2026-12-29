@@ -1,0 +1,41 @@
+{
+  "claims": [
+    {
+      "id": "acme-price",
+      "text": "Acme Cloud costs $10 per month on the starter plan.",
+      "sources": [
+        {
+          "url": "https://example.com/acme/pricing",
+          "quote": "Starter plan: $10/month, billed annually.",
+          "retrieved_at": "2026-12-29"
+        },
+        {
+          "url": "https://example.org/reviews/acme",
+          "quote": "the starter tier runs ten dollars a month",
+          "retrieved_at": "2026-12-28"
+        }
+      ],
+      "counter": [
+        { "url": "https://example.net/acme-promo", "note": "promotional pricing may differ" }
+      ],
+      "confidence": 0.9,
+      "expires_at": "2028-06-30",
+      "verdict": "supported"
+    },
+    {
+      "id": "acme-regions",
+      "text": "Acme Cloud operates in 12 regions.",
+      "sources": [
+        {
+          "url": "https://example.com/acme/regions",
+          "quote": "available in 12 regions worldwide",
+          "retrieved_at": "2026-12-29"
+        }
+      ],
+      "counter": [],
+      "confidence": 0.7,
+      "expires_at": "2028-03-31",
+      "verdict": "supported"
+    }
+  ]
+}
